@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Installed skills (users run `make skills` to install)
+.agents/
+.claude/
+
+# skills lock file should be committed (tracks installed skill versions)
+!skills-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.uv/
+
+# marimo
+.marimo/
+
+# macOS
+.DS_Store
+
+# Tunnel PID
+/tmp/runpod-tunnel.pid
+
+# Notebook outputs (optional — remove if you want to track outputs)
+# *.ipynb
