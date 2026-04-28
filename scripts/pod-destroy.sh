@@ -28,7 +28,8 @@ echo "Destroying pod $POD_ID..."
 echo "WARNING: All data NOT in /workspace will be lost."
 echo ""
 read -rp "Confirm destroy? [y/N] " CONFIRM
-if [[ "${CONFIRM,,}" != "y" ]]; then
+# macOS ships Bash 3.2, so avoid ${var,,} (Bash 4+ only).
+if [[ "$(printf '%s' "$CONFIRM" | tr '[:upper:]' '[:lower:]')" != "y" ]]; then
     echo "Aborted."
     exit 0
 fi

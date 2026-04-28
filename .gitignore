@@ -1,6 +1,9 @@
 # Secrets
 .env
 
+# Notebooks
+notebooks/
+
 # Installed skills (users run `make skills` to install)
 .agents/
 .claude/
