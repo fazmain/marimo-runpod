@@ -6,7 +6,11 @@ notebooks/
 
 # Installed skills (users run `make skills` to install)
 .agents/
-.claude/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/runpod-marimo-ops/
+!.claude/skills/runpod-marimo-ops/SKILL.md
 
 # skills lock file should be committed (tracks installed skill versions)
 !skills-lock.json
